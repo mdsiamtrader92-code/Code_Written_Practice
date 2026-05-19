@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create raws by number</title>
+  </head>
+  <body>
+    <script>
+      var output = "";
+      var totalnumberofraws = 5;
+
+      for (var i = 1; i <= totalnumberofraws; i++) {
+        for (var j = 1; j <= i; j++) {
+          output += j + " ";
+        }
+        document.write(output + "</br>");
+        output = "";
+      }
+    </script>
+  </body>
+</html>
